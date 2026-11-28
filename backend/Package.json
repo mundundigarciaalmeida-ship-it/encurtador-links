@@ -1,0 +1,13 @@
+{
+  "name": "encurtador-links",
+  "version": "1.0.0",
+  "description": "Encurtador de links com Node.js, Express e MongoDB.",
+  "main": "backend/servidor.js",
+  "scripts": {
+    "start": "node backend/servidor.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "mongoose": "^8.8.0"
+  }
+}
