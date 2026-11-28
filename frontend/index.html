@@ -1,1 +1,25 @@
+<!-- Fornece a estrutura visual da interface para o utilizador interagir. -->
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Encurtador de Links</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Encurtador de Links</h1>
+    <form id="linkForm">
+      <input type="url" id="originalUrl" placeholder="Cola aqui o teu link longo" required>
+      <button type="submit">Encurtar</button>
+    </form>
+    <div id="resultado" class="oculto">
+      <p>Link encurtado:</p>
+      <a id="shortenedLink" href="#" target="_blank"></a>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
 
